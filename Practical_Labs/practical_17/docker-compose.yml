@@ -1,0 +1,5 @@
+services:
+  php-lfi-lab:
+    build: .
+    ports:
+      - "127.0.0.1:8017:80"
