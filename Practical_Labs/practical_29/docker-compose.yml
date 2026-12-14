@@ -1,0 +1,5 @@
+services:
+  dvga:
+    image: dolevf/dvga:latest
+    ports:
+      - "127.0.0.1:5013:5013"
