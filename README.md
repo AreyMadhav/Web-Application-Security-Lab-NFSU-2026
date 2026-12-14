@@ -1,6 +1,6 @@
 # Web Application Security Laboratory Practicals
 
-**A friendly learning guide to the practicals in `WAS-26-27-PR.pdf`**  
+**A friendly learning guide to the practicals Web Application Security**  
 **By AreyMadhav**
 
 📄 [View or download the practical list (WAS-26-27-PR.pdf)](./WAS-26-27-PR.pdf)
