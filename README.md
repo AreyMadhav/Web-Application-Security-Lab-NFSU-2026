@@ -11,18 +11,18 @@ Welcome! This repository accompanies the *MSCS26-PC-102L: Web Application Securi
 
 ## What is in this workspace?
 
-The syllabus names 30 practicals. This workspace contains folders for practicals 5–30, with some exercises implemented as small local Flask/PHP demos and some supplied as Docker-based labs. Practical folders 1–4 and 8 are not present here. The table below describes the syllabus topics and points out where the workspace has a practical folder; a folder is a learning fixture, not necessarily a complete implementation of every technique in the syllabus.
+The syllabus names 30 practicals. This workspace contains folders for practicals 1–30. Practicals 1–4 and 8 currently have Markdown writeups based on `main.tex`; some later exercises are implemented as small local Flask/PHP demos and some are supplied as Docker-based labs. A folder is a learning guide or fixture, not necessarily a complete implementation of every technique in the syllabus.
 
 | No. | Practical topic | Workspace guide |
 |---:|---|---|
-| 1 | Nmap scanning and service enumeration | Not included in this workspace |
-| 2 | Passive information gathering and OSINT | Not included in this workspace |
-| 3 | Web server fingerprinting and technology detection | Not included in this workspace |
-| 4 | Email security and SPF/DKIM/DMARC analysis | Not included in this workspace |
+| 1 | Nmap scanning and service enumeration | [practical_01](./practical_01/README.md) — Markdown writeup |
+| 2 | Passive information gathering and OSINT | [practical_02](./practical_02/README.md) — Markdown writeup |
+| 3 | Web server fingerprinting and technology detection | [practical_03](./practical_03/README.md) — Markdown writeup |
+| 4 | Email security and SPF/DKIM/DMARC analysis | [practical_04](./practical_04/README.md) — Markdown writeup |
 | 5 | Proxy and HTTP traffic interception | [practical_05](./practical_05/) — local request-tampering target for use with Burp Suite or ZAP |
 | 6 | Automated vulnerability scanning | [practical_06](./practical_06/) — Juice Shop container scan target |
 | 7 | WAF detection and bypass concepts | [practical_07](./practical_07/) — local ModSecurity CRS and Juice Shop comparison |
-| 8 | HTTP method detection and exploitation | Not included in this workspace |
+| 8 | HTTP method detection and exploitation | [practical_08](./practical_08/README.md) — Markdown writeup |
 | 9 | Secure source code review (SAST concepts) | [practical_09](./practical_09/) — simple code-pattern checks |
 | 10 | Clickjacking | [practical_10](./practical_10/) — vulnerable and header-protected response examples |
 | 11 | Password attacks | [practical_11](./practical_11/) — local login fixture for discussing weak authentication |
