@@ -1,0 +1,11 @@
+services:
+  juice-shop:
+    image: bkimminich/juice-shop:latest
+    expose: ["3000"]
+  modsecurity:
+    image: owasp/modsecurity-crs:nginx
+    depends_on: [juice-shop]
+    environment:
+      BACKEND: "http://juice-shop:3000"
+    ports:
+      - "127.0.0.1:8087:8080"
