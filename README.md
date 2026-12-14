@@ -1,4 +1,4 @@
-# Web Application Security Laboratory Practicals
+# Web Application Security Laboratory
 
 **A friendly learning guide to the practicals Web Application Security**  
 **By AreyMadhav**
